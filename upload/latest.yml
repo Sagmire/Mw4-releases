@@ -1,24 +1,22 @@
-version: 1.14.0
+version: 1.15.1
 files:
-  - url: Hajin-Route-Planner-Setup-1.14.0.exe
-    sha512: qqAhKSe3mRzrzT2Lq46aaJ9OTfmvCRxiINNNAkTu5oez8590wV1WLGmJR9iMw9QwQBdX/vfz7swjYSYq0jLL4Q==
-    size: 83358977
-path: Hajin-Route-Planner-Setup-1.14.0.exe
-sha512: qqAhKSe3mRzrzT2Lq46aaJ9OTfmvCRxiINNNAkTu5oez8590wV1WLGmJR9iMw9QwQBdX/vfz7swjYSYq0jLL4Q==
+  - url: Hajin-Route-Planner-Setup-1.15.1.exe
+    sha512: TSwvI9adsS0hFYeH4hHahlZsSc+rM2h9AUgt6jxu8drJoeEU2mU09b1UYHuK0oN6h38r9ZBiRiKIVRy/K0xUBA==
+    size: 83361270
+path: Hajin-Route-Planner-Setup-1.15.1.exe
+sha512: TSwvI9adsS0hFYeH4hHahlZsSc+rM2h9AUgt6jxu8drJoeEU2mU09b1UYHuK0oN6h38r9ZBiRiKIVRy/K0xUBA==
 releaseNotes: |
   ## What's new in this version
 
-  - **New: Find.** A third view next to Map and Plan a run, with an item finder and a key map.
-  - **Item finder.** Pick any item to light up every place it spawns, with the list of spots underneath. Click a spot to jump to it, or press Add to run.
-  - **Key map.** Pick a key to see its door and where the key comes from, with the steps to get in. **Show every key door** lights up all 55 locked rooms at once.
-  - **Loot table.** Every item and key in one table with where to find it. Filter it, sort it by any column, and click a place to see it on the map.
-  - **Much more on the map.** All 14 UAV Towers, 22 exfil sites, 18 safes, 28 ammo and armor caches, Lost Supply Drop spots, crashed drones, SAM sites, the Battle Tank's four routes, Hanex Bank vaults, gas stations, fire stations and clinics. The busier layers start hidden: turn them on in the Map list.
-  - **62 keys** (was 29), with 30 more key doors placed on the map.
-  - **More exact positions** for the strongholds, exfils and safes, from dmzmap.com's Hajin map.
+  - **Season 1 Reloaded:** notes for the new Neutral (PvE) and Contested lobbies: X01 is always PvP, Contested has better Lieutenant weapon and key drops and better rare-container loot, and dog tags pay less in Neutral. Also the harder-hitting electrical hazards in X01's Supply Depot, the new Deep Vault exit, and the Resupply Run event (Dec 15 to Jan 5) for Deep Vault 406 cards.
+  - **Spawn table.** Find → **Open the spawn table** now shows, for every item: which containers drop it and how often (where players have measured it), the places on the map, its sell value, how to print it, and how many recipes use it. Sort by any column, filter by name, container or place.
+  - **By place.** Switch the spawn table to **By place** to see every spot on the map and everything that spawns there, with the key it needs.
+  - **New item:** Volatile Explosives.
+  - **Late-November patches:** Lieutenant dog tag cash now pays every squad member, and you can ping loot in the Deathstalker's wreckage.
 
   ## How to install
 
   Already have the app? Click **Check for updates** in the top bar, or install the file below over your current version.
 
   New to the app? Download **Hajin-Route-Planner-Setup-*.exe** below and double-click it. If Windows says "Windows protected your PC", click **More info → Run anyway**.
-releaseDate: '2026-11-15T05:47:03.184Z'
+releaseDate: '2026-12-03T17:58:34.971Z'
